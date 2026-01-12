@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ListeNet - Gizlilik Politikası</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .logo {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #1a1a2e;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .update-date {
+            display: inline-block;
+            background: #f8f9fa;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #666;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: #1a1a2e;
+            font-size: 20px;
+            margin: 30px 0 15px 0;
+            padding-left: 15px;
+            border-left: 4px solid #667eea;
+        }
+
+        h3 {
+            color: #444;
+            font-size: 16px;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+
+        .privacy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin: 5px;
+        }
+
+        .privacy-badge.negative {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .badges-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .contact-box {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #f0f0f0;
+            color: #999;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px;
+                border-radius: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="logo">🛒</div>
+                <h1>ListeNet Gizlilik Politikası</h1>
+                <p class="subtitle">Akıllı Alışveriş Listesi Uygulaması</p>
+                <span class="update-date">📅 Son Güncelleme: 12 Ocak 2026</span>
+            </div>
+
+            <div class="highlight-box">
+                <h3>📋 Özet</h3>
+                <p>ListeNet, gizliliğinize saygı duyar. Verileriniz yalnızca cihazınızda ve isteğe bağlı olarak iCloud
+                    hesabınızda saklanır. Hiçbir veri sunucularımızda tutulmaz, üçüncü taraflarla paylaşılmaz ve reklam
+                    SDK'sı kullanılmaz.</p>
+            </div>
+
+            <div class="badges-container">
+                <span class="privacy-badge negative">🚫 Reklam SDK'sı Yok</span>
+                <span class="privacy-badge negative">🚫 Veri Takibi Yok</span>
+                <span class="privacy-badge">✅ Veriler Cihazınızda</span>
+                <span class="privacy-badge">✅ iCloud Şifrelemesi</span>
+            </div>
+
+            <h2>1. Toplanan Veriler</h2>
+            <p>ListeNet, uygulamanın temel işlevselliği için aşağıdaki verileri toplar:</p>
+            <ul>
+                <li><strong>Alışveriş listeleri ve ürünler:</strong> Oluşturduğunuz listeler ve eklediğiniz ürünler</li>
+                <li><strong>Uygulama ayarları:</strong> Tema tercihleri, bildirim ayarları</li>
+                <li><strong>Pro abonelik durumu:</strong> Apple tarafından işlenir ve yönetilir</li>
+            </ul>
+
+            <h2>2. Toplamadığımız Veriler</h2>
+            <p>Aşağıdaki verileri hiçbir şekilde toplamıyoruz:</p>
+            <ul>
+                <li>🚫 Kişisel kimlik bilgileri (ad, e-posta, telefon)</li>
+                <li>🚫 Konum verileri</li>
+                <li>🚫 Cihaz tanımlayıcıları (IDFA, IDFV)</li>
+                <li>🚫 Kullanım analitiği veya davranış izleme</li>
+                <li>🚫 Reklam kimlikleri</li>
+            </ul>
+
+            <h2>3. Verilerin Saklanması</h2>
+
+            <h3>Yerel Depolama</h3>
+            <ul>
+                <li>Tüm verileriniz cihazınızda SwiftData teknolojisi ile güvenli şekilde saklanır</li>
+                <li>Sunucularımıza hiçbir veri gönderilmez</li>
+                <li>Verilerinize yalnızca siz erişebilirsiniz</li>
+            </ul>
+
+            <h3>iCloud Senkronizasyonu (Pro)</h3>
+            <ul>
+                <li>İsteğe bağlı şifreli depolama</li>
+                <li>Apple'ın veri koruma standartlarına uygun</li>
+                <li>Uçtan uca şifreleme ile korunur</li>
+                <li>Apple Gizlilik Politikası kapsamında yönetilir</li>
+            </ul>
+
+            <h2>4. Cihaz İzinleri</h2>
+
+            <h3>📷 Kamera (Pro)</h3>
+            <p>Sadece barkod tarama özelliği için kullanılır. Görüntüler kaydedilmez veya paylaşılmaz.</p>
+
+            <h3>🔔 Bildirimler</h3>
+            <p>Yerel hatırlatıcılar için kullanılır. Push notification sunucusu kullanılmaz, tüm bildirimler cihazınızda
+                oluşturulur.</p>
+
+            <h2>5. Üçüncü Taraf Hizmetleri</h2>
+            <p>ListeNet aşağıdaki Apple hizmetlerini kullanır:</p>
+            <ul>
+                <li><strong>Apple StoreKit:</strong> Uygulama içi satın almalar için</li>
+                <li><strong>Apple iCloud:</strong> İsteğe bağlı veri senkronizasyonu için (Pro)</li>
+            </ul>
+            <p>Bu hizmetler Apple'ın gizlilik politikası kapsamında yönetilir.</p>
+
+            <h2>6. Çocukların Gizliliği</h2>
+            <p>ListeNet 4+ yaş için uygundur ve çocuklardan özel olarak veri toplamaz. Uygulama, 13 yaş altı
+                kullanıcılardan kişisel bilgi talep etmez.</p>
+
+            <h2>7. Veri Silme</h2>
+            <ul>
+                <li><strong>Uygulama silme:</strong> Uygulamayı sildiğinizde tüm yerel veriler otomatik olarak silinir
+                </li>
+                <li><strong>iCloud verileri:</strong> Ayarlar → Apple ID → iCloud → Depolamayı Yönet yolunu izleyerek
+                    silebilirsiniz</li>
+            </ul>
+
+            <h2>8. Değişiklikler</h2>
+            <p>Bu gizlilik politikasında yapılacak değişiklikler bu sayfada yayınlanacaktır. Önemli değişiklikler için
+                uygulama içi bildirim gönderilecektir.</p>
+
+            <div class="contact-box">
+                <h3>📧 İletişim</h3>
+                <p>Gizlilik ile ilgili sorularınız için:</p>
+                <p><a href="mailto:privacy@listenet.app">privacy@listenet.app</a></p>
+                <p style="margin-top: 15px; font-size: 13px; color: #999;">
+                    Genel destek: <a href="mailto:support@listenet.app">support@listenet.app</a>
+                </p>
+            </div>
+
+            <div class="footer">
+                <p>© 2026 ListeNet. Tüm hakları saklıdır.</p>
+                <p style="margin-top: 5px;">
+                    <a href="terms.html" style="color: #667eea; text-decoration: none;">Kullanım Şartları</a> ·
+                    <a href="eula.html" style="color: #667eea; text-decoration: none;">EULA</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
